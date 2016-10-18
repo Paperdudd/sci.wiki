@@ -4,7 +4,7 @@ SCI论文写作句库
 —2016-10-18更新by陈坤
 ---------------------
 
-	Introduction
+Introduction
 ---------------------
 	Obstructive sleep apnea–hypopnea syndrome (OSAHS) is the most common type of sleep-disordered breathing (SDB), with a reported prevalence of 2% in middle-aged women and 4% among middle-aged men in the US.
 >流行病学数据、强调重要性（大家可以根据自己的理解、在后面打tag）
@@ -37,6 +37,7 @@ Discussion
 Conclution
 ---------------------
 	The HHT-CPC spectrum could exhibit more detailed temporal-frequency information about cardiopulmonary coupling during sleep.
+
 >新技术的优势在哪里
 	The proposed technique might serve as a complementary approach to enhance diagnostic efforts.
 
